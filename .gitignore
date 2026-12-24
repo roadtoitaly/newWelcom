@@ -7,3 +7,7 @@ ssh-key-*
 *.key
 *.key.pub
 road_to_italy_session/
+ssh-key-*
+*.key
+*.key.pub
+road_to_italy_session/
