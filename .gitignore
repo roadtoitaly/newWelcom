@@ -3,3 +3,7 @@ node_modules/
 *.bak-*
 .env
 website/
+ssh-key-*
+*.key
+*.key.pub
+road_to_italy_session/
