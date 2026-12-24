@@ -4,7 +4,7 @@ const axios = require('axios');
 const qrcode = require('qrcode-terminal');
 const fs = require('fs');
 
-process.on('uncaughtException', err => console.error('\n [Uncaught Exception]:', err));
+process.on('uncaughtException', err => console.error('\n🚨 [Uncaught Exception]:', err));
 process.on('unhandledRejection', err => console.error('\n🚨 [Unhandled Rejection]:', err));
 
 const GOOGLE_SHEET_WEBHOOK_URL = 'https://script.google.com/macros/s/AKfycbx8u48FlP0FEYnkE5bQN-pqk4tmLHglzrHuukJiX3eWOkp_7wi5AgpSMT4UtxSoWMVV/exec';
